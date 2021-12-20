@@ -7,11 +7,17 @@ Create an issue: https://github.com/Ukraine1449/Kronteq/issues
 **Server owners and operators:**
 First of all when installing this plugin you will need a MySQL database. This is required to store player stats. There are some available for free so I recommend using one of these. To use this, place it in your plugins folder, restart your server, input the name, password, username and IP of the database and restart your server again. The plugin is now fully operational. The current commands are in the players section. In the future I might add admin commands. If you want something added to the plugin please create an Issue at the link above with your request. The last part is permissions. It is not currently completed so it will be filled out as soon as permissions are added and I remember. 
 **Permissions:**
+
 SUMO.debug (for the debuging command. just outputs all major variables in main class)
+
 SUMO.duel (send/accept/deny a duel request)
+
 SUMO.leavequeue (leave the queue of the sumo battles0
+
 SUMO.getQueue (displays the current queue of the sumo arena
+
 SUMO.joinQueue (join the queue of the sumo arena)
+
 SUMO.stats (show your own or another players stats)
 
 
